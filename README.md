@@ -96,6 +96,21 @@ The project includes two interactive dashboards:
 - Time-to-hire analysis
 - Interactive filtering by department, source and experience level
 
+
+## Dashboard Previews
+
+### Power BI Recruitment Dashboard
+
+![Power BI Recruitment Dashboard](dashboard/Screenshots/PowerBI_Recruitment_Dashboard.png)
+
+### Excel Recruitment Dashboard
+
+![Excel Recruitment Dashboard](dashboard/Screenshots/Excel_Recruitment_Dashboard.png)
+
+### Recruitment Funnel Analysis
+
+![Recruitment Funnel](dashboard/Screenshots/Recruitment_Funnel.png)
+
 ## Recommendations
 
 1. Review the screening-to-interview transition to understand the largest proportional drop-off in the recruitment funnel.
