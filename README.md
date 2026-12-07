@@ -109,7 +109,7 @@ The project includes two interactive dashboards:
 
 ### Recruitment Funnel Analysis
 
-![Recruitment Funnel](dashboard/Screenshots/Recruitment_Funnel.png)
+![Recruitment Funnel](dashboard/Screenshots/Recruitment_funnel.png)
 
 ## Recommendations
 
